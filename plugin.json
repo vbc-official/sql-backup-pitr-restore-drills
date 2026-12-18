@@ -1,0 +1,17 @@
+{
+  "name": "sql-backup-pitr-restore-drills",
+  "displayName": "Automated Backups, Point-in-Time Recovery (PITR), and Restore Drills (Sao lưu Tự động, Phục hồi Điểm Thời gian (PITR) và Diễn tập Khôi phục)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-backup-pitr-restore-drills",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Automated Backups, Point-in-Time Recovery (PITR), and Restore Drills | Sao lưu Tự động, Phục hồi Điểm Thời gian (PITR) và Diễn tập Khôi phục - Thiết kế luồng sao lưu cơ sở dữ liệu vật",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-backup-pitr-restore-drills (Sao lưu Tự động, Phục hồi Điểm Thời gian (PITR) và Diễn tập Khôi phục) to my current task",
+    "Validate inputs and checklist for sql-backup-pitr-restore-drills"
+  ]
+}
